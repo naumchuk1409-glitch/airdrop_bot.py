@@ -1,0 +1,10 @@
+[
+    {
+        "name": "Test Airdrop",
+        "link": "https://example.com"
+    }
+]
+/add ZetaChain | https://zetachain.com | 2026-02-01
+/done 1
+/todo
+"reward": "~50$"
